@@ -1,0 +1,154 @@
+backend 
+we will create a server => response provide 
+client side => request 
+server side => response 
+frontend to backend => APi => Application programming interface 
+
+get  => call the data from  database  
+post  => save the data in database 
+put  => update all the data in database 
+patch  => particular user update 
+delete  => remove the data 
+
+http://localhost:5000
+
+http => hyper text transfer protocol 
+https => hyper text transfer protocol secured 
+
+Port no => 5000 , 3000 
+
+IP address => local IP address 
+
+
+node js is a runtime environment of javascript 
+that allow us to execute the javascript code outside the browser 
+
+
+what node allow us 
+
+1. backend application 
+2. rest API 
+3. authentication system 
+4. chat application 
+5. payment integration 
+
+
+javascript => programming language 
+node.js => runtime environment 
+express.js => backend web framework 
+npm => package manager 
+
+
+
+
+module in node js => a module is a reusable block of code that can be imported and used in starting express.js 
+
+
+
+function add(name) {
+    console.log("student added");
+}
+
+add("suman");
+
+
+
+built in module  => fs , path , http , os , event 
+
+custom module  => student.js , 
+
+third party module  => express.js , mongoose , bcrypt 
+
+
+require => function used in to import modules into a javascript file in node.js 
+
+fs module => file system module  => the file syste module is a built-in node.js module that allow us to interact with file and directories on our computer 
+
+
+create a file  => writeFile()
+read a file  => readFile()
+update file => appendfile()
+delete file => unlink()
+rename file 
+create   folder => mkdir()
+read folder content => readdir()
+and delete folder 
+
+
+
+HTTP => hyper text transfer protocol 
+
+http is a communication protocol used to transfer data between a client and a server over a network 
+
+
+client side => it is an application or device that sends a request to a server to access information or services 
+
+
+server side => it is computer or software application that receives client request  , processess them and retuen response 
+
+
+///////////request 
+GET / student HTTP/1.1 
+hOST : localhost:5000
+
+GET => http method 
+/student => requested route 
+HTTP/1.1 => HTTP protocol version 
+host => server hostname 
+5000 => port no 
+
+
+///// response 
+
+HTTP/1.1 200 OK 
+content-Type : application/json
+
+{
+    "message" : "student fetched successfully"
+}
+
+
+200 => status code 
+Ok => status description 
+content-type => response data format 
+JSON => response body 
+
+
+
+http.createServer() => create an HTTP server 
+server.listen() => start listening for request
+req.url => requested URL , path 
+req.method => HTTP request method 
+res.write() => send response content
+res.end() => complete the response 
+res.writeHead => sets status and header 
+
+
+PORT NO 
+
+3000 => React / development server 
+5000 => node.js backend 
+8000 => development server 
+8080 => web applications 
+27017 => mongoDB default 
+
+
+
+status code 
+
+200 => Ok
+201 => created 
+204 => no content 
+400 => bad request 
+401 => unauthorized 
+403 => forbidden 
+404 => not found 
+500 => internal server error
+
+
+
+
+
+
+
+
